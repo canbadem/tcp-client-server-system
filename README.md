@@ -96,3 +96,9 @@ Multiple clients can be run simultaneously, each in a separate process.
 - File I/O and management
 - Multithreading and concurrency control
 - C# programming and Windows Forms GUI development
+
+---
+
+## License
+
+This project is licensed under the MIT License.
